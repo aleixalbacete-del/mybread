@@ -86,4 +86,4 @@ El servidor web públic rep peticions dels clients i es comunica amb el backend.
 | Sistema de pagament TPV | Permet pagar físicament a la botiga |
 | Passarel·la de pagament | Permet pagar en línia |
 
-![Definició del sistema](img/definicio.png)
+![Definició del sistema](img/SisemaMybread.png)
